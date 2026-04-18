@@ -1,0 +1,68 @@
+{
+  "navigation": {
+    "logo": {
+      "src": "Grafterr",
+      "alt": "Grafterr logo"
+    },
+    "links": ["Products", "Solutions"],
+    "cta": {
+      "label": "Contact sales",
+      "url": "#"
+    }
+  },
+  "hero": {
+    "headlinePrefix": "Looking for a new",
+    "headlineGradient": "technology provider?",
+    "subheadline": "Explore our success stories to see how businesses like yours have transformed with Grafterr’s technology.",
+    "cta": {
+      "label": "Learn more",
+      "url": "#features"
+    },
+    "decorativeShapes": [
+      {
+        "type": "circle",
+        "variant": "teal"
+      },
+      {
+        "type": "rectangle",
+        "variant": "coral"
+      }
+    ]
+  },
+  "featuresSection": {
+    "title": "More ways Grafterr can help you",
+    "titleAccent": "grow your business",
+    "subtitle": "An award-winning, end-to-end restaurant technology & payments platform, designed to streamline food service and automate complex venue operations.",
+    "carousel": {
+      "itemsPerView": {
+        "mobile": 1,
+        "tablet": 2,
+        "desktop": 3
+      },
+      "showArrows": true
+    },
+    "products": [
+      {
+        "tag": "Point of sale",
+        "title": "Point of Sale",
+        "description": "A modern POS that speeds up orders, payments, and venue operations with an intuitive touchscreen workflow.",
+        "image": "/image 269.png",
+        "alt": "Point of sale terminal"
+      },
+      {
+        "tag": "Self-service",
+        "title": "Self-service",
+        "description": "Self-order kiosks and QR menus that let guests browse, order, and pay confidently.",
+        "image": "/image 270.png",
+        "alt": "Self-service kiosk"
+      },
+      {
+        "tag": "Kitchen management",
+        "title": "Kitchen management",
+        "description": "Kitchen screens, routing, and automated prep workflows built for speed and accuracy.",
+        "image": "/image 249.png",
+        "alt": "Kitchen management display"
+      }
+    ]
+  }
+}
